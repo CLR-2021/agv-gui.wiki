@@ -41,11 +41,11 @@ Deliver food to customers.
 ## Technical progress
 The project consists of:
 
-<img src="https://github.com/CLR-2021/agv-documents/tree/master/Mine/assets/componentsOfProject.jpg" alt="componentsOfProject" width="500"/>
+<img src="https://github.com/CLR-2021/agv-documents/blob/master/Mine/assets/componentsOfProject.jpg" alt="componentsOfProject" width="500"/>
   
 Team is divided into:
 ### MECHANICAL
-SW tools used: [SolidWorks <img src="https://github.com/CLR-2021/agv-documents/tree/master/External/assets/SolidWorks-Logo.png" alt="SolidWorks" height="20"/>](https://www.solidworks.com/)
+SW tools used: [SolidWorks <img src="https://github.com/CLR-2021/agv-documents/blob/master/External/assets/SolidWorks-Logo.png" alt="SolidWorks" height="20"/>](https://www.solidworks.com/)
 
 ***Responsibilities***
    * 3D design.
@@ -54,9 +54,9 @@ SW tools used: [SolidWorks <img src="https://github.com/CLR-2021/agv-documents/t
    * Manufacturing.
    * etc.
 
-***Progress***: can be found in file [Mechanical_Tasks.xlsx](Mechanical/Mechanical_Tasks.xlsx)
+***Progress***: can be found in file [Mechanical_Tasks.xlsx](https://github.com/CLR-2021/agv-mechanical/blob/master/Mechanical_Tasks.xlsx)
 
-***Work***: can be found in folder [Mechanical](Mechanical/)
+***Work***: can be found in [repo](https://github.com/CLR-2021/agv-mechanical)
 
 ### ELECTRICAL
 ***Responsibilities***
@@ -66,31 +66,31 @@ SW tools used: [SolidWorks <img src="https://github.com/CLR-2021/agv-documents/t
    * PCB design of some boards.
    * etc.
 
-***Progress***: can be found in file [Electrical_Tasks.xlsx](Electrical/Electrical_Tasks.xlsx)
+***Progress***: can be found in file [Electrical_Tasks.xlsx](https://github.com/CLR-2021/agv-electrical/blob/master/Electrical_Tasks.xlsx)
 
-***Work***: can be found in folder [Electrical](Electrical/)
+***Work***: can be found in [repo](https://github.com/CLR-2021/agv-electrical)
 
 ### SOFTWARE
-SW tools used: [VS Code <img src="https://github.com/CLR-2021/agv-documents/tree/master/External/assets/VSCode_logo.png" alt="VSCode" height="20"/>](https://www.arduino.cc/en/software) 
+SW tools used: [VS Code <img src="https://github.com/CLR-2021/agv-documents/blob/master/External/assets/VSCode_logo.png" alt="VSCode" height="20"/>](https://code.visualstudio.com/download) 
 
-Platform used: [Arduino Uno <img src="https://github.com/CLR-2021/agv-documents/tree/master/External/assets/arduino-logo.png" alt="Arduino" width="20"/>](https://www.arduino.cc/en/software) 
+Platform used: [Arduino Uno <img src="https://github.com/CLR-2021/agv-documents/blob/master/External/assets/arduino-logo.png" alt="Arduino" width="20"/>](https://www.arduino.cc/en/software) 
 
 ***Responsibilities***: Responsible for the hidden part of the project.
    * SW design based on Autosar architecture.
    * Bare Metal programming.
 
-***Progress***: can be found in file [SW_Tasks.xlsx](SW/SW_Tasks.xlsx)
+***Progress***: can be found in file [SW_Tasks.xlsx](https://github.com/CLR-2021/agv-sw/blob/master/SW_Tasks.xlsx)
 
-***Work***: can be found in folder [SW](SW/)
+***Work***: can be found in [repo](https://github.com/CLR-2021/agv-sw)
 
 ### GUI
-SW tools used: [LabView <img src="https://github.com/CLR-2021/agv-documents/tree/master/External/assets/Labview-logo.png" alt="Labview" height="20"/>](https://www.ni.com/en-lb/support/downloads/software-products/download.labview.html#411240)
+SW tools used: [LabView <img src="https://github.com/CLR-2021/agv-documents/blob/master/External/assets/Labview-logo.png" alt="Labview" height="20"/>](https://www.ni.com/en-lb/support/downloads/software-products/download.labview.html#411240)
 
 ***Responsibilities***: Create an interactive graphical user interface used to control AGV destination and show the current position at real time.
 
-***Progress***: can be found in file [GUI_Tasks.xlsx](GUI/GUI_Tasks.xlsx)
+***Progress***: can be found in file [GUI_Tasks.xlsx](https://github.com/CLR-2021/agv-gui/blob/master/GUI_Tasks.xlsx)
 
-***Work***: can be found in folder [GUI](GUI/)
+***Work***: can be found in [repo](https://github.com/CLR-2021/agv-gui)
 
 ---
 ## What is CLR?
@@ -104,7 +104,7 @@ We aim to use robots either on the ground (AGVs) or on the air (drones). So, AGV
 ---
 ## Support our efforts!
 
-[<img src="https://github.com/CLR-2021/agv-documents/tree/master/External/assets/COFFEE_BUTTON.png" alt="Buy me a COFFEE!!" height="50"/>](https://www.buymeacoffee.com/makaram99)
+[<img src="https://github.com/CLR-2021/agv-documents/blob/master/External/assets/COFFEE_BUTTON.png" alt="Buy me a COFFEE!!" height="50"/>](https://www.buymeacoffee.com/makaram99)
 
 [Or leave a tip! ヾ(°∇°*)](https://www.paypal.me/kmahmoud633)
 
